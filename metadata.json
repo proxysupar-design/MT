@@ -1,0 +1,6 @@
+{
+  "name": "GhostM Browser",
+  "description": "GhostM Browser - Safe & Secure Web Browser developed by SÎGMÄ",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
